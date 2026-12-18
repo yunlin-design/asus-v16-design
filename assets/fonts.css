@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'Wix Madefor Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f1.woff2) format('woff2');
+  unicode-range: U+20-7e, U+a9, U+ae, U+2014, U+2019, U+2122;
+}
+@font-face {
+  font-family: 'Wix Madefor Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f2.woff2) format('woff2');
+  unicode-range: U+20-7e, U+a9, U+ae, U+2014, U+2019, U+2122;
+}
+@font-face {
+  font-family: 'Wix Madefor Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/f3.woff2) format('woff2');
+  unicode-range: U+20-7e, U+a9, U+ae, U+2014, U+2019, U+2122;
+}
+@font-face {
+  font-family: 'Tiro Kannada';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f4.woff2) format('woff2');
+  unicode-range: U+20-7e, U+a9, U+ae, U+2014, U+2019, U+2122;
+}
